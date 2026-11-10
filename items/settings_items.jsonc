@@ -348,7 +348,7 @@
                 "inherit_codes": false
             },
             {
-                "name": "K Levels Letters Randomized",
+                "name": "K Levels Randomized",
                 "img": "images/settings/kong_letters/setting_k_levels_enabled.png",
                 "codes": "k_levels_setting, k_levels_enabled",
                 "inherit_codes": false
