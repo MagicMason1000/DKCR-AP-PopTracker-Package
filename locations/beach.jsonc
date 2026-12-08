@@ -1291,53 +1291,57 @@
 						"name": "Collect All Beach Puzzle Pieces",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_pp_enabled"]
 					},
 					{
 						"name": "Collect All Beach KONG Letters",
 						"chest_unopened_img": "images/locations/collectible_kong_letter_set.png",
 						"chest_opened_img": "images/locations/collectible_kong_letter_set_collected.png",
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_kong_enabled"]
 					},
 					{
 						"name": "Complete All Beach Levels",
 						"chest_unopened_img": "images/locations/level_goal.png",
 						"chest_opened_img": "images/locations/level_goal_completed.png",
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_clear_enabled"]
 					},
 					{
 						"name": "Complete All Beach Levels in Mirror Mode",
 						"chest_unopened_img": "images/locations/mirror_mode.png",
 						"chest_opened_img": "images/locations/mirror_mode_completed.png",
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_mirror_enabled"]
 					},
 					{
 						"name": "Collect All Beach Bronze Medals",
 						"chest_unopened_img": "images/locations/ta_bronze.png",
 						"chest_opened_img": "images/locations/ta_medal_completed.png",
-						"visibility_rules": ["ta_bronze_enabled"],
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_ta_enabled, ta_bronze_enabled"]
 					},
 					{
 						"name": "Collect All Beach Silver Medals",
 						"chest_unopened_img": "images/locations/ta_silver.png",
 						"chest_opened_img": "images/locations/ta_medal_completed.png",
-						"visibility_rules": ["ta_silver_enabled"],
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_ta_enabled, ta_silver_enabled"]
 					},
 					{
 						"name": "Collect All Beach Gold Medals",
 						"chest_unopened_img": "images/locations/ta_gold.png",
 						"chest_opened_img": "images/locations/ta_medal_completed.png",
-						"visibility_rules": ["ta_gold_enabled"],
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_ta_enabled, ta_gold_enabled"]
 					},
 					{
 						"name": "Collect All Beach Shiny Gold Medals",
 						"chest_unopened_img": "images/locations/ta_shiny_gold.png",
 						"chest_opened_img": "images/locations/ta_shiny_gold_completed.png",
-						"visibility_rules": ["ta_shiny_gold_enabled"],
-						"item_count": 1
+						"item_count": 1,
+						"visibility_rules": ["setting_bundle_ta_enabled, ta_shiny_gold_enabled"]
 					}
                 ],
                 "map_locations": [
