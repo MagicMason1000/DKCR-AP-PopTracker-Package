@@ -16,7 +16,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|1|2"]
 					}
 				],
@@ -91,7 +91,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|2|2"]
 					}
 				],
@@ -166,7 +166,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|3|2"]
 					}
 				],
@@ -241,7 +241,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|4|2"]
 					}
 				],
@@ -316,7 +316,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|5|2"]
 					}
 				],
@@ -391,7 +391,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|6|2"]
 					}
 				],
@@ -466,7 +466,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|7|2"]
 					}
 				],
@@ -541,7 +541,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|8|2"]
 					}
 				],
@@ -610,7 +610,7 @@
 						"name": "Puzzle Pieces Accessible",
 						"chest_unopened_img": "images/locations/collectible_pp_set.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"access_rules": ["$WorldCheck|9|2"]
 					}
 				],

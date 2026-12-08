@@ -11,7 +11,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
                         "access_rules": ["ground_pound"]
                     },
@@ -19,7 +19,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
                         "access_rules": [""]
                     },
@@ -27,7 +27,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
                         "access_rules": [""]
                     },
@@ -35,7 +35,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
                         "access_rules": [""]
                     },
@@ -43,7 +43,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
                         "access_rules": [""]
                     },
@@ -67,7 +67,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_5.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_5_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},

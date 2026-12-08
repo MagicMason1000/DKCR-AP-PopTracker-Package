@@ -287,14 +287,35 @@
         "stages": [
             {
                 "name": "Puzzle Pieces Not Randomized",
-                "img": "images/settings/puzzle_pieces/setting_pp_disabled.png",
-                "codes": "setting_pp, pp_disabled",
+                "img": "images/settings/puzzle_pieces/setting_pp_locations_disabled.png",
+                "codes": "setting_pp_locations, pp_locations_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Puzzle Pieces Randomized",
-                "img": "images/settings/puzzle_pieces/setting_pp_enabled.png",
-                "codes": "setting_pp, pp_enabled",
+                "img": "images/settings/puzzle_pieces/setting_pp_locations_enabled.png",
+                "codes": "setting_pp_locations, pp_locations_enabled",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Puzzle Pieces Unlock Bosses",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+		"initial_stage_idx": 0, // False
+        "stages": [
+            {
+                "name": "Puzzle Pieces Do Not Unlock Bosses",
+                "img": "images/settings/puzzle_pieces/setting_pp_bosses_disabled.png",
+                "codes": "setting_pp_bosses, pp_bosses_disabled",
+                "inherit_codes": false
+            },
+            {
+                "name": "Puzzle Pieces Unlock Bosses",
+                "img": "images/settings/puzzle_pieces/setting_pp_bosses_enabled.png",
+                "codes": "setting_pp_bosses, pp_bosses_enabled",
                 "inherit_codes": false
             }
         ]

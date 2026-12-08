@@ -46,7 +46,8 @@
                                 "item_size": "96,96",
                                 "rows": [
                                     [
-                                        "setting_pp"
+                                        "setting_pp_locations",
+                                        "setting_pp_bosses"
                                     ],
                                     [
                                         "setting_bossReq1",

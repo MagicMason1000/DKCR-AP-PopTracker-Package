@@ -10,7 +10,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -18,7 +18,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, blast_barrel"]
 					},
@@ -34,7 +34,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, blast_barrel, grab"]
 					},
@@ -42,7 +42,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, blast_barrel, grab, ground_pound"]
 					},
@@ -50,7 +50,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, blast_barrel, grab, roll", "arrow_barrel, blast_barrel, grab, diddy"]
 					},
@@ -66,7 +66,7 @@
 						"name": "Puzzle Piece 6",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, blast_barrel, grab"]
 					},
@@ -90,7 +90,7 @@
 						"name": "Puzzle Piece 7",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, blast_barrel, grab, blow"]
 					},
@@ -114,7 +114,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_7.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_7_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -183,7 +183,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, ground_pound"]
 					},
@@ -191,7 +191,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, skull_barrel"]
 					},
@@ -199,7 +199,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, ground_pound"]
 					},
@@ -223,7 +223,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab"]
 					},
@@ -239,7 +239,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab"]
 					},
@@ -263,7 +263,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_5.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_5_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -340,7 +340,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel"]
 					},
@@ -348,7 +348,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, duck, grab", "skull_barrel, roll, grab"]
 					},
@@ -356,7 +356,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, duck, ground_pound, arrow_barrel, blast_barrel", "skull_barrel, roll, ground_pound, arrow_barrel, blast_barrel"]
 					},
@@ -364,7 +364,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, duck", "skull_barrel, roll"]
 					},
@@ -380,7 +380,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, duck", "skull_barrel, roll"]
 					},
@@ -388,7 +388,7 @@
 						"name": "Puzzle Piece 6",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, roll"]
 					},
@@ -396,7 +396,7 @@
 						"name": "Puzzle Piece 7",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, duck, arrow_barrel", "skull_barrel, roll"]
 					},
@@ -428,7 +428,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_7.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_7_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -497,7 +497,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -505,7 +505,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -513,7 +513,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["ground_pound, arrow_barrel"]
 					},
@@ -537,7 +537,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["blow, grab, ground_pound"]
 					},
@@ -545,7 +545,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["blow, grab", "blow, roll", "blow, diddy", "blow, skull_barrel"]
 					},
@@ -561,7 +561,7 @@
 						"name": "Puzzle Piece 6",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["blow, roll", "blow, diddy"]
 					},
@@ -569,7 +569,7 @@
 						"name": "Puzzle Piece 7",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["blow, grab", "blow, roll", "blow, diddy", "blow, skull_barrel"]
 					},
@@ -593,7 +593,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_7.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_7_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -654,7 +654,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, skull-blast_barrel"]
 					},
@@ -662,7 +662,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel"]
 					},
@@ -678,7 +678,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, skull_barrel"]
 					},
@@ -686,7 +686,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, skull_barrel"]
 					},
@@ -694,7 +694,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, skull_barrel, ground_pound"]
 					},
@@ -718,7 +718,7 @@
 						"name": "Puzzle Piece 6",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, skull_barrel, skull-blast_barrel, ground_pound"]
 					},
@@ -734,7 +734,7 @@
 						"name": "Puzzle Piece 7",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["arrow_barrel, skull_barrel, skull-blast_barrel, ground_pound"]
 					},
@@ -758,7 +758,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_7.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_7_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -827,7 +827,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["ground_pound"]
 					},
@@ -835,7 +835,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["roll", "diddy"]
 					},
@@ -851,7 +851,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab"]
 					},
@@ -867,7 +867,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab", "diddy"]
 					},
@@ -875,7 +875,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, skull_barrel, arrow_barrel, blast_barrel"]
 					},
@@ -891,7 +891,7 @@
 						"name": "Puzzle Piece 6",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab"]
 					},
@@ -899,7 +899,7 @@
 						"name": "Puzzle Piece 7",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab"]
 					},
@@ -923,7 +923,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_7.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_7_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -984,7 +984,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -1000,7 +1000,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, ground_pound"]
 					},
@@ -1008,7 +1008,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, skull-blast_barrel"]
 					},
@@ -1032,7 +1032,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, throwing_barrel"]
 					},
@@ -1040,7 +1040,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, ground_pound, arrow_barrel"]
 					},
@@ -1056,7 +1056,7 @@
 						"name": "Puzzle Piece 6",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, ground_pound"]
 					},
@@ -1064,7 +1064,7 @@
 						"name": "Puzzle Piece 7",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["grab, ground_pound"]
 					},
@@ -1088,7 +1088,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_7.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_7_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -1149,7 +1149,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["roll"]
 					},
@@ -1165,7 +1165,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["roll, ground_pound"]
 					},
@@ -1173,7 +1173,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["roll, ground_pound"]
 					},
@@ -1197,7 +1197,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["roll, ground_pound"]
 					},
@@ -1205,7 +1205,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["roll, ground_pound"]
 					},
@@ -1237,7 +1237,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_5.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_5_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},
@@ -1299,7 +1299,7 @@
 						"name": "Puzzle Piece 1",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["roll", "diddy"]
 					},
@@ -1307,7 +1307,7 @@
 						"name": "Puzzle Piece 2",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel"]
 					},
@@ -1315,7 +1315,7 @@
 						"name": "Puzzle Piece 3",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel"]
 					},
@@ -1323,7 +1323,7 @@
 						"name": "Puzzle Piece 4",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, skull-blast_barrel"]
 					},
@@ -1331,7 +1331,7 @@
 						"name": "Puzzle Piece 5",
 						"chest_unopened_img": "images/locations/collectible_puzzle_piece.png",
 						"chest_opened_img": "images/locations/collectible_puzzle_piece_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": ["skull_barrel, skull-blast_barrel"]
 					},
@@ -1354,7 +1354,7 @@
 						"name": "Puzzle Piece Set",
 						"chest_unopened_img": "images/locations/collectible_pp_set_5.png",
 						"chest_opened_img": "images/locations/collectible_pp_set_5_collected.png",
-						"visibility_rules": ["pp_enabled"],
+						"visibility_rules": ["pp_locations_enabled"],
 						"item_count": 1,
 						"access_rules": [""]
 					},

@@ -61,7 +61,7 @@ Tracker:AddLayouts("layouts/broadcast.jsonc")
 Tracker:AddLayouts("layouts/settings.jsonc")
 
 function TogglePuzzleView(togglevariant) -- Switches what item appears in the Puzzle Piece slot based on tracker settings.
-    local settingState = Tracker:FindObjectForCode("setting_pp").CurrentStage
+    local settingState = Tracker:FindObjectForCode("setting_pp_bosses").CurrentStage
     local paths = {
         "layouts/standard/itemtoggle_boss.jsonc",
         "layouts/standard/itemtoggle_pp.jsonc",
@@ -80,17 +80,17 @@ end
 if VARIANT == "standard" then
     Tracker:AddLayouts("layouts/standard/layout.jsonc")
     Tracker:AddLayouts("layouts/standard/items.jsonc")
-    ScriptHost:AddWatchForCode("itemtoggle_pp_boss_standard", "setting_pp", function () TogglePuzzleView(1) end)
+    ScriptHost:AddWatchForCode("itemtoggle_pp_boss_standard", "setting_pp_bosses", function () TogglePuzzleView(1) end)
     TogglePuzzleView(1)
 elseif VARIANT == "compact" then
     Tracker:AddLayouts("layouts/compact/layout.jsonc")
     Tracker:AddLayouts("layouts/compact/items.jsonc")
-    ScriptHost:AddWatchForCode("itemtoggle_pp_boss_compact", "setting_pp", function () TogglePuzzleView(3) end)
+    ScriptHost:AddWatchForCode("itemtoggle_pp_boss_compact", "setting_pp_bosses", function () TogglePuzzleView(3) end)
     TogglePuzzleView(3)
 elseif VARIANT == "items_only" then
     Tracker:AddLayouts("layouts/items_only/items.jsonc")
     Tracker:AddLayouts("layouts/items_only/layout.jsonc")
-    ScriptHost:AddWatchForCode("itemtoggle_pp_boss_io", "setting_pp", function () TogglePuzzleView(5) end)
+    ScriptHost:AddWatchForCode("itemtoggle_pp_boss_io", "setting_pp_bosses", function () TogglePuzzleView(5) end)
     TogglePuzzleView(5)
 end
 

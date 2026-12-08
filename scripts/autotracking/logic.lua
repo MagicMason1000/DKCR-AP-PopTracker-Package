@@ -99,7 +99,7 @@ function WorldCheck(world, checkType)
     end
 
     if (checkType == 2) then -- PUZZLE PIECES
-        local ppSetting = Tracker:FindObjectForCode("setting_pp")
+        local ppSetting = Tracker:FindObjectForCode("setting_pp_locations")
         if ppSetting then
             if (ppSetting.CurrentStage == 0) then
                 if ENABLE_WORLDCHECK_LOG then print("WorldCheck: Ending early as Puzzle Pieces are disabled.") end
@@ -316,7 +316,7 @@ function BossCheck(world)
         print(string.format("BossCheck: Called with world = %s", world))
     end
     
-    local ppSetting = Tracker:FindObjectForCode("setting_pp")
+    local ppSetting = Tracker:FindObjectForCode("setting_pp_bosses")
     if ppSetting then
 
         if ppSetting.CurrentStage == 0 then -- Progressive Boss Level Unlocks
