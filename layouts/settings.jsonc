@@ -18,15 +18,18 @@
                         "content": [
                             {
                                 "type": "itemgrid",
+                                "h_alignment": "center",
                                 "item_margin": "4,4",
-                                "item_size": "144,144",
+                                "item_size": "96,96",
                                 "rows": [
                                     [
                                         "setting_goal"
                                     ],
                                     [
+                                        "",
                                         "setting_golden_temple",
-                                        "setting_orb_amount"
+                                        "setting_orb_amount",
+                                        ""
                                     ]
                                 ]
                             }
@@ -38,8 +41,8 @@
                         "content": [
                             {
                                 "type": "itemgrid",
-                                "item_margin": "4,4",
                                 "h_alignment": "center",
+                                "item_margin": "4,4",
                                 "item_size": "96,96",
                                 "rows": [
                                     [
@@ -67,8 +70,8 @@
                         "content": [
                             {
                                 "type": "itemgrid",
-                                "item_margin": "4,4",
                                 "h_alignment": "center",
+                                "item_margin": "4,4",
                                 "item_size": "96,96",
                                 "rows": [
                                     [
@@ -97,8 +100,8 @@
                         "content": [
                             {
                                 "type": "itemgrid",
+                                "h_alignment": "center",
                                 "item_margin": "4,4",
-                                "h_alignment": "left",
                                 "item_size": "96,96",
                                 "rows": [
                                     [
@@ -124,9 +127,9 @@
                         "content": [
                             {
                                 "type": "itemgrid",
-                                "item_margin": "8,8",
                                 "h_alignment": "center",
-                                "item_size": "120,120",
+                                "item_margin": "4,4",
+                                "item_size": "96,96",
                                 "rows": [
                                     [
                                         "setting_bundle_pp",
@@ -136,7 +139,8 @@
                                         "setting_bundle_clear",
                                         "setting_bundle_mirror",
                                         "setting_bundle_ta"
-                                    ]
+                                    ],
+                                    ["", "", "", ""]
                                 ]
                             }
                         ]
@@ -147,8 +151,8 @@
                         "content": [
                             {
                                 "type": "itemgrid",
-                                "item_margin": "4,4",
                                 "h_alignment": "center",
+                                "item_margin": "4,4",
                                 "item_size": "96,96",
                                 "rows": [
                                     [
