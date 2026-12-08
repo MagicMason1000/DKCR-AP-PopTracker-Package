@@ -133,7 +133,7 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 	}
 
 	-- MARK: Goals
-	-- Goal
+	-- Goal Requirement
 	-- 0 = Triple T
 	-- 1 = Golden Temple
 	-- 2 = All K Levels
@@ -145,19 +145,30 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 	elseif ENABLE_DEBUG_LOG then
 		print(string.format(ERROR .. "ApplySlotData failed check nil for Goal setting.\n\tsetting.GoalOption = %s\n\tslotData.GoalOption = %s", setting.GoalOption, slotData.GoalOption))
 	end
-
-	-- Level Clear type settings
-	if (setting.NormalClears and slotData.NormalClears) then
-		setting.NormalClears.CurrentStage = slotData.NormalClears
+	
+	-- Golden Temple Enabled setting
+	if (setting.GoldenTemple and slotData.GoldenTemple) then
+		setting.GoldenTemple.CurrentStage = slotData.GoldenTemple
 		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: set Normal Clear setting to %s (%s)", slotData.NormalClears, abled[1 + slotData.NormalClears]))
+			print(string.format("ApplySlotData: Golden Temple enabled setting set to %s (%s)", slotData.GoldenTemple, abled[1 + slotData.GoldenTemple]))
 		end
 	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Level Clear type settings.\n\tsetting.NormalClears = %s\n\tslotData.NormalClears = %s", setting.NormalClears, slotData.NormalClears))
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Golden Temple setting.\n\tsetting.GoldenTemple = %s\n\tslotData.GoldenTemple = %s", setting.GoldenTemple, slotData.GoldenTemple))
+	end
+	
+	-- Rare Orb entrance requirement
+	if (setting.RareOrbAmount and slotData.RareOrbAmount) then
+		setting.RareOrbAmount.CurrentStage = slotData.RareOrbAmount
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: Golden Temple Orb Requirement set to %s Rare Orbs", slotData.RareOrbAmount))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil on Rare Orb req setting.\n\tsetting.RareOrbAmount = %s\n\tslotData.RareOrbAmount = %s", setting.RareOrbAmount, slotData.RareOrbAmount))
 	end
 
+	-- MARK: PPs
 	-- Puzzle Pieces enabled setting
-	if setting.PuzzlePieces and slotData.PPEnabled then
+	if (setting.PuzzlePieces and slotData.PPEnabled) then
 		setting.PuzzlePieces.CurrentStage = slotData.PPEnabled
 		if ENABLE_DEBUG_LOG then
 			print(string.format("ApplySlotData: Puzzle Pieces enabled setting set to %s (%s)", slotData.PPEnabled, abled[1 + slotData.PPEnabled]))
@@ -188,8 +199,9 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 		end
 	end
 
+	-- MARK: Letters
 	-- KONG Letters enabled setting
-	if setting.KONGLetters and slotData.LettersEnabled then
+	if (setting.KONGLetters and slotData.LettersEnabled) then
 		setting.KONGLetters.CurrentStage = slotData.LettersEnabled
 		if ENABLE_DEBUG_LOG then
 			print(string.format("ApplySlotData: KONG Letters enabled setting set to %s (%s)", slotData.LettersEnabled, abled[1 + slotData.LettersEnabled]))
@@ -199,7 +211,7 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 	end
 
 	-- K Levels enabled setting
-	if setting.KLevels and slotData.KLevelsEnabled then
+	if (setting.KLevels and slotData.KLevelsEnabled) then
 		setting.KLevels.CurrentStage = slotData.KLevelsEnabled
 		if ENABLE_DEBUG_LOG then
 			print(string.format("ApplySlotData: K Levels enabled setting set to %s (%s)", slotData.KLevelsEnabled, abled[1 + slotData.KLevelsEnabled]))
@@ -239,7 +251,89 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 			print(string.format(ERROR .. "ApplySlotData failed check nil for K Level reqs.\n\tkReqSettings[%s] = %s\n\tkReqsData[%s] = %s", world, kReqSettings[world], world, kReqsData[world]))
 		end
 	end
+	
+	-- MARK: Clear Types
+	-- Level Clear type settings
+	if (setting.NormalClears and slotData.NormalClears) then
+		setting.NormalClears.CurrentStage = slotData.NormalClears
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: set Normal Clear setting to %s (%s)", slotData.NormalClears, abled[1 + slotData.NormalClears]))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Level Clear type settings.\n\tsetting.NormalClears = %s\n\tslotData.NormalClears = %s", setting.NormalClears, slotData.NormalClears))
+	end
 
+	-- Time Attack Enabled setting
+	if (slotData.TAClears) then
+
+		if (slotData.TAClears == 0) then
+			if (setting.TABronze and setting.TASilver and setting.TAGold and setting.TAShinyGold) then
+				setting.TABronze.CurrentStage = slotData.TABronze
+				setting.TASilver.CurrentStage = slotData.TASilver
+				setting.TAGold.CurrentStage = slotData.TAGold
+				setting.TAShinyGold.CurrentStage = slotData.TAShinyGold
+				if ENABLE_DEBUG_LOG then
+					print(string.format("ApplySlotData: set Time Attack Bronze Medal setting to %s (%s)", slotData.TABronze, abled[1 + slotData.TABronze]))
+					print(string.format("ApplySlotData: set Time Attack Silver Medal setting to %s (%s)", slotData.TASilver, abled[1 + slotData.TASilver]))
+					print(string.format("ApplySlotData: set Time Attack Gold Medal setting to %s (%s)", slotData.TAGold, abled[1 + slotData.TAGold]))
+					print(string.format("ApplySlotData: set Time Attack Shiny Gold Medal setting to %s (%s)", slotData.TAShinyGold, abled[1 + slotData.TAShinyGold]))
+				end
+			elseif ENABLE_DEBUG_LOG then
+				print(string.format(ERROR .. "ApplySlotData failed check nil for Time Attack medals.\n\ttaBronzeObj = %s\n\ttaSilverObj = %s\n\ttaGoldObj = %s\n\ttaShinyGoldObj = %s", setting.TABronze, setting.TASilver, setting.TAGold, setting.TAShinyGold))
+			end
+		elseif ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: Time Attack not enabled. Skipping medal settings."))		
+		end
+	
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Level Clear type settings.\n\tslotData.TAClears = %s", slotData.TAClears))
+	end
+
+	-- Mirror Mode Enabled setting
+	if (setting.MMEnabled and slotData.MMClears) then
+		setting.MMEnabled.CurrentStage = slotData.MMClears
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: Mirror Mode enabled setting set to %s (%s)", slotData.MMClears, abled[1 + slotData.MMClears]))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Mirror Mode enabled setting.\n\tsetting.MMEnabled = %s\n\tslotData.MMClears = %s", setting.MMEnabled, slotData.MMClears))
+	end
+
+	-- Mirror Mode Shard Amount setting
+	if (setting.MMShards and slotData.MMShards) then
+		if (slotData.MMShards == 0) then
+			setting.MMShards.AcquiredCount = 1
+		else
+			setting.MMShards.AcquiredCount = slotData.MMShards
+		end
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: Mirror Mode unlock amount setting set to %s Mirror Shards", slotData.MMShards))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Mirror Shards setting.\n\tsetting.MMShards = %s\n\tslotData.MMShards = %s", setting.MMShards, slotData.MMShards))
+	end
+
+	-- Puzzle Piece Bundles
+	if (setting.BundlePP and slotData.BundlePP) then
+		setting.BundlePP.CurrentStage = slotData.BundlePP
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: Puzzle Piece Bundle setting set to %s (%s)", slotData.BundlePP, abled[1 + slotData.BundlePP]))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Puzzle Piece Bundle setting.\n\tsetting.BundlePP = %s\n\tslotData.BundlePP = %s", setting.BundlePP, slotData.BundlePP))
+	end
+	
+	-- KONG Letters Bundles
+	if (setting.BundleKONG and slotData.BundleKONG) then
+		setting.BundleKONG.CurrentStage = slotData.BundleKONG
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: Puzzle Piece Bundle setting set to %s (%s)", slotData.BundleKONG, abled[1 + slotData.BundleKONG]))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Puzzle Piece Bundle setting.\n\tsetting.BundleKONG = %s\n\tslotData.BundleKONG = %s", setting.BundleKONG, slotData.BundleKONG))
+	end
+
+	-- MARK: Misc
 	-- Map Key settings
 	local keyData = {
 		slotData.Key1,
@@ -270,96 +364,6 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 		elseif ENABLE_DEBUG_LOG then
 			print(string.format(ERROR .. "ApplySlotData failed check nil for Map Key settings.\n\tkeySettings[%s] = %s\n\tkeyData[%s] = %s", world, keySettings[world], world, keyData[world]))
 		end
-	end
-
-	-- Time Attack Enabled setting
-	if (slotData.TAClears) then
-
-		if (slotData.TAClears == 0) then
-			if (setting.TABronze and setting.TASilver and setting.TAGold and setting.TAShinyGold) then
-				setting.TABronze.CurrentStage = slotData.TABronze
-				setting.TASilver.CurrentStage = slotData.TASilver
-				setting.TAGold.CurrentStage = slotData.TAGold
-				setting.TAShinyGold.CurrentStage = slotData.TAShinyGold
-				if ENABLE_DEBUG_LOG then
-					print(string.format("ApplySlotData: set Time Attack Bronze Medal setting to %s (%s)", slotData.TABronze, abled[1 + slotData.TABronze]))
-					print(string.format("ApplySlotData: set Time Attack Silver Medal setting to %s (%s)", slotData.TASilver, abled[1 + slotData.TASilver]))
-					print(string.format("ApplySlotData: set Time Attack Gold Medal setting to %s (%s)", slotData.TAGold, abled[1 + slotData.TAGold]))
-					print(string.format("ApplySlotData: set Time Attack Shiny Gold Medal setting to %s (%s)", slotData.TAShinyGold, abled[1 + slotData.TAShinyGold]))
-				end
-			elseif ENABLE_DEBUG_LOG then
-				print(string.format(ERROR .. "ApplySlotData failed check nil for Time Attack medals.\n\ttaBronzeObj = %s\n\ttaSilverObj = %s\n\ttaGoldObj = %s\n\ttaShinyGoldObj = %s", setting.TABronze, setting.TASilver, setting.TAGold, setting.TAShinyGold))
-			end
-		elseif ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Time Attack not enabled. Skipping medal settings."))		
-		end
-	
-	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Level Clear type settings.\n\tslotData.TAClears = %s", slotData.TAClears))
-	end
-
-	-- Mirror Mode Enabled setting
-	if setting.MMEnabled and slotData.MMClears then
-		setting.MMEnabled.CurrentStage = slotData.MMClears
-		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Mirror Mode enabled setting set to %s (%s)", slotData.MMClears, abled[1 + slotData.MMClears]))
-		end
-	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Mirror Mode enabled setting.\n\tsetting.MMEnabled = %s\n\tslotData.MMClears = %s", setting.MMEnabled, slotData.MMClears))
-	end
-
-	-- Mirror Mode Shard Amount setting
-	if setting.MMShards and slotData.MMShards then
-		if (slotData.MMShards == 0) then
-			setting.MMShards.AcquiredCount = 1
-		else
-			setting.MMShards.AcquiredCount = slotData.MMShards
-		end
-		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Mirror Mode unlock amount setting set to %s Mirror Shards", slotData.MMShards))
-		end
-	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Mirror Shards setting.\n\tsetting.MMShards = %s\n\tslotData.MMShards = %s", setting.MMShards, slotData.MMShards))
-	end
-	
-	-- Golden Temple Enabled setting
-	if setting.GoldenTemple and slotData.GoldenTemple then
-		setting.GoldenTemple.CurrentStage = slotData.GoldenTemple
-		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Golden Temple enabled setting set to %s (%s)", slotData.GoldenTemple, abled[1 + slotData.GoldenTemple]))
-		end
-	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Golden Temple setting.\n\tsetting.GoldenTemple = %s\n\tslotData.GoldenTemple = %s", setting.GoldenTemple, slotData.GoldenTemple))
-	end
-
-	-- Puzzle Piece Bundles
-	if setting.BundlePP and slotData.BundlePP then
-		setting.BundlePP.CurrentStage = slotData.BundlePP
-		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Puzzle Piece Bundle setting set to %s (%s)", slotData.BundlePP, abled[1 + slotData.BundlePP]))
-		end
-	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Puzzle Piece Bundle setting.\n\tsetting.BundlePP = %s\n\tslotData.BundlePP = %s", setting.BundlePP, slotData.BundlePP))
-	end
-	
-	-- KONG Letters Bundles
-	if setting.BundleKONG and slotData.BundleKONG then
-		setting.BundleKONG.CurrentStage = slotData.BundleKONG
-		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Puzzle Piece Bundle setting set to %s (%s)", slotData.BundleKONG, abled[1 + slotData.BundleKONG]))
-		end
-	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Puzzle Piece Bundle setting.\n\tsetting.BundleKONG = %s\n\tslotData.BundleKONG = %s", setting.BundleKONG, slotData.BundleKONG))
-	end
-
-	-- Rare Orbs Requirement setting
-	if setting.RareOrbAmount and slotData.RareOrbAmount then
-		setting.RareOrbAmount.CurrentStage = slotData.RareOrbAmount
-		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Golden Temple Orb Requirement set to %s Rare Orbs", slotData.RareOrbAmount))
-		end
-	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil on Rare Orb req setting.\n\tsetting.RareOrbAmount = %s\n\tslotData.RareOrbAmount = %s", setting.RareOrbAmount, slotData.RareOrbAmount))
 	end
 
 	-- Smog Clear required setting
