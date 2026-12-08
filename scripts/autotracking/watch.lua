@@ -12,6 +12,8 @@ for world = 1, 8 do
 end
 -- Watch Puzzle Piece item.
 ScriptHost:AddWatchForCode("ppItemWatch", "puzzle_piece", function () SetPuzzleStatus() end)
+-- Watch Puzzle Piece Total setting.
+ScriptHost:AddWatchForCode("ppTotalWatch", "setting_pp_generation_total", function () SetPuzzleStatus() end)
 -- Watch Factory Button item and settings.
 ScriptHost:AddWatchForCode("buttonSettingWatch", "setting_factory_button", function () SetItemStatus("Button") end)
 ScriptHost:AddWatchForCode("buttonItemWatch", "factory_button", function () SetItemStatus("Button") end)
@@ -68,41 +70,48 @@ function SetLetterStatus(settingCode, letterCode)
 end
 
 -- MARK: Puzzles
+-- Changes the text color of acquired Puzzle Pieces based on the highest amount required for any bosses.
 function SetPuzzleStatus()
     if ENABLE_PUZZLESTATUS_LOG then
         print(string.format("\nSetPuzzleStatus: Called."))
     end
 
-    local bossReqCode
-    local max = 0
-    for world = 1, 8 do
-        bossReqCode = Tracker:FindObjectForCode("setting_bossReq" .. world)
-        if bossReqCode then
-            if (bossReqCode.AcquiredCount > max) then
-                max = bossReqCode.AcquiredCount
-            end
-        else
-            if ENABLE_DEBUG_LOG then
-                print(string.format(ERROR .. "SetPuzzleStatus failed check nil for world = %s, bossReqCode = %s\n", world, bossReqCode))
-            end
-            return
-        end
-    end
-    if ENABLE_PUZZLESTATUS_LOG then
-        print(string.format("SetPuzzleStatus: Max Puzzle Piece requirement is %s.", max))
-    end
-
+    local totalPPobj = Tracker:FindObjectForCode("setting_pp_generation_total")
     local ppAmount = Tracker:FindObjectForCode("puzzle_piece")
-    if ppAmount then
+    if (totalPPobj and ppAmount) then
 
-        if (ppAmount.AcquiredCount >= max) then
+        -- Set max:
+        ppAmount.MaxCount = totalPPobj.AcquiredCount
+
+        -- Color text change:
+        local bossReqCode
+        local max = 0
+        for world = 1, 8 do
+            bossReqCode = Tracker:FindObjectForCode("setting_bossReq" .. world)
+            if bossReqCode then
+                if (bossReqCode.AcquiredCount > max) then
+                    max = bossReqCode.AcquiredCount
+                end
+            else
+                if ENABLE_DEBUG_LOG then
+                    print(string.format(ERROR .. "SetPuzzleStatus failed check nil.\n\tworld = %s\n\tbossReqCode = %s", world, bossReqCode))
+                end
+                return
+            end
+        end
+        if ENABLE_PUZZLESTATUS_LOG then
+            print(string.format("SetPuzzleStatus: Max Puzzle Piece requirement is %s.", max))
+        end
+
+
+        if (ppAmount.AcquiredCount >= max or ppAmount.AcquiredCount >= totalPPobj.AcquiredCount) then
             ppAmount.BadgeTextColor = "#1fff1f"
             if ppAmount.AcquiredCount == 0 then
                 ppAmount.BadgeText = "0"
                 ppAmount.Active = true
             end
             if ENABLE_PUZZLESTATUS_LOG then
-                print(string.format("SetPuzzleStatus [SUCCESS]: Highest Puzzle Piece requirement met. Acquired text now set to green."))
+                print(string.format("SetPuzzleStatus [SUCCESS]: Highest Puzzle Piece requirement met, or max reached. Acquired text now set to green."))
             end
         else
             ppAmount.BadgeTextColor = "#ffffff"
@@ -113,9 +122,9 @@ function SetPuzzleStatus()
                 print(string.format("SetPuzzleStatus [FAIL]: Highest Puzzle Piece requirement not met. Acquired text now set to white."))
             end
         end
-
+        
     elseif ENABLE_DEBUG_LOG then
-        print(string.format(ERROR .. "SetPuzzleStatus failed check nil for ppAmount = %s\n", ppAmount))
+        print(string.format(ERROR .. "SetPuzzleStatus failed check nil.\n\ttotalPPobj = %s\n\tppAmount = %s", totalPPobj, ppAmount))
     end
 end
 

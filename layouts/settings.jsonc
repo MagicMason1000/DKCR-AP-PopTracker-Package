@@ -47,6 +47,7 @@
                                 "rows": [
                                     [
                                         "setting_pp_locations",
+                                        "setting_pp_generation_total",
                                         "setting_pp_bosses"
                                     ],
                                     [

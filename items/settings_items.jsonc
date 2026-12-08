@@ -321,6 +321,14 @@
         ]
     },
     {
+        "name": "Total Puzzle Pieces in Generation",
+        "type": "consumable",
+        "img": "images/settings/puzzle_pieces/setting_pp_generation_total.png",
+        "codes": "setting_pp_generation_total",
+        "max_quantity": 371,
+        "initial_quantity": 250
+    },
+    {
         "name": "Boss Puzzle Piece Requirement (W1)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq1.png",
