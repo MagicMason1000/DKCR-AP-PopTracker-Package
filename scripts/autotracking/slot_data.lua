@@ -10,7 +10,8 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
         NormalClears = Tracker:FindObjectForCode("setting_normal_clears"),
 		MMEnabled = Tracker:FindObjectForCode("setting_mirror_mode"),
 		MMShards = Tracker:FindObjectForCode("setting_mirror_shards"),
-        PuzzlePieces = Tracker:FindObjectForCode("setting_pp"),
+        PPLocations = Tracker:FindObjectForCode("setting_pp_locations"),
+        PPBosses = Tracker:FindObjectForCode("setting_pp_bosses"),
         KONGLetters = Tracker:FindObjectForCode("setting_kong"),
 
         BossReq1 = Tracker:FindObjectForCode("setting_bossReq1"),
@@ -76,8 +77,8 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 		TAGold = APWorldData["time_attack_resolved"]["Gold"],
 		TAShinyGold = APWorldData["time_attack_resolved"]["Shiny Gold"],
 
-		PPEnabled = APWorldData["puzzle_pieces"],
-		BossUnlockWithPP = APWorldData["puzzle_pieces_unlock_bosses"],
+		PPLocations = APWorldData["puzzle_pieces"],
+		PPBosses = APWorldData["puzzle_pieces_unlock_bosses"],
 		MaxPP = APWorldData["puzzle_piece_amount"],
 		
 		BossReq1 = APWorldData["jungle_boss_access"],
@@ -167,14 +168,24 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 	end
 
 	-- MARK: PPs
-	-- Puzzle Pieces enabled setting
-	if (setting.PuzzlePieces and slotData.PPEnabled) then
-		setting.PuzzlePieces.CurrentStage = slotData.PPEnabled
+	-- Puzzle Piece locations enabled setting
+	if (setting.PPLocations and slotData.PPLocations) then
+		setting.PPLocations.CurrentStage = slotData.PPLocations
 		if ENABLE_DEBUG_LOG then
-			print(string.format("ApplySlotData: Puzzle Pieces enabled setting set to %s (%s)", slotData.PPEnabled, abled[1 + slotData.PPEnabled]))
+			print(string.format("ApplySlotData: Puzzle Pieces enabled setting set to %s (%s)", slotData.PPLocations, abled[1 + slotData.PPLocations]))
 		end
 	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Puzzle Pieces enabled setting.\n\tsetting.PuzzlePieces = %s\n\tslotData.PPEnabled = %s", setting.PuzzlePieces, slotData.PPEnabled))
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Puzzle Pieces enabled setting.\n\tsetting.PPLocations = %s\n\tslotData.PPLocations = %s", setting.PPLocations, slotData.PPLocations))
+	end
+	
+	-- Puzzle Pieces Unlock Bosses setting
+	if (setting.PPBosses and slotData.PPBosses) then
+		setting.PPBosses.CurrentStage = slotData.PPBosses
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: Puzzle Pieces Unlock Bosses setting set to %s (%s)", slotData.PPBosses, abled[1 + slotData.PPBosses]))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Puzzle Pieces Unlock Bosses setting.\n\tsetting.PPBosses = %s\n\tslotData.PPBosses = %s", setting.PPBosses, slotData.PPBosses))
 	end
 
 	-- Puzzle Piece Boss Requirement settings
