@@ -5,32 +5,32 @@
 
 for world = 1, 8 do
     -- For all 8 worlds, creates a watch which triggers any time the KONG Letter requirement settings are changed.
-    ScriptHost:AddWatchForCode("kSettingWatch" .. world, "kReq" .. world, function () SetLetterStatus("kReq" .. world, "letters_" .. world) end)
-    ScriptHost:AddWatchForCode("kItemWatch" .. world, "letters_" .. world, function () SetLetterStatus("kReq" .. world, "letters_" .. world) end)
+    ScriptHost:AddWatchForCode("kSettingWatch" .. world, "setting_kReq" .. world, function () SetLetterStatus("setting_kReq" .. world, "letters_" .. world) end)
+    ScriptHost:AddWatchForCode("kItemWatch" .. world, "letters_" .. world, function () SetLetterStatus("setting_kReq" .. world, "letters_" .. world) end)
     -- For all 8 worlds, watch the Puzzle Piece boss requirement setting.
-    ScriptHost:AddWatchForCode("ppSettingWatch" .. world, "bossReq" .. world, function () SetPuzzleStatus() end)
+    ScriptHost:AddWatchForCode("ppSettingWatch" .. world, "setting_bossReq" .. world, function () SetPuzzleStatus() end)
 end
 -- Watch Puzzle Piece item.
 ScriptHost:AddWatchForCode("ppItemWatch", "puzzle_piece", function () SetPuzzleStatus() end)
 -- Watch Factory Button item and settings.
-ScriptHost:AddWatchForCode("buttonSettingWatch", "factory_button_setting", function () SetItemStatus("Button") end)
+ScriptHost:AddWatchForCode("buttonSettingWatch", "setting_factory_button", function () SetItemStatus("Button") end)
 ScriptHost:AddWatchForCode("buttonItemWatch", "factory_button", function () SetItemStatus("Button") end)
 -- Watch Mirror Shard amount setting, Mirror Shard item, and Mirror Mode enabled setting.
-ScriptHost:AddWatchForCode("shardSettingWatch", "mirror_shards_setting", function () SetItemStatus("Shard") end)
+ScriptHost:AddWatchForCode("shardSettingWatch", "setting_mirror_shards", function () SetItemStatus("Shard") end)
 ScriptHost:AddWatchForCode("shardItemWatch", "mirror_shard", function () SetItemStatus("Shard") end)
-ScriptHost:AddWatchForCode("mirrorSettingWatch", "mirror_mode_setting", function () SetItemStatus("Shard") end)
+ScriptHost:AddWatchForCode("mirrorSettingWatch", "setting_mirror_mode", function () SetItemStatus("Shard") end)
 -- Watch Feathery Companion setting.
-ScriptHost:AddWatchForCode("fcSettingWatch", "fc_setting", function () SetSquawks() end)
+ScriptHost:AddWatchForCode("fcSettingWatch", "setting_fc", function () SetSquawks() end)
 -- Watch Rare Orb item and setting.
 ScriptHost:AddWatchForCode("orbItemWatch1", "rare_orb", function () SetItemStatus("Orb") end)
 ScriptHost:AddWatchForCode("orbItemWatch2", "rare_orb", function () SetIcon("Orb") end)
-ScriptHost:AddWatchForCode("orbSettingWatch1", "orbs_setting", function () SetItemStatus("Orb") end)
-ScriptHost:AddWatchForCode("orbSettingWatch2", "orbs_setting", function () SetIcon("Orb") end)
+ScriptHost:AddWatchForCode("orbSettingWatch1", "setting_orbs", function () SetItemStatus("Orb") end)
+ScriptHost:AddWatchForCode("orbSettingWatch2", "setting_orbs", function () SetIcon("Orb") end)
 -- Watch Progressive Boss Unlock item.
 ScriptHost:AddWatchForCode("bossUnlockWatch", "boss_unlock", function () SetIcon("Boss Unlock") end)
 -- Watch Progressive K Unlock item.
-ScriptHost:AddWatchForCode("kLevelUnlockWatch", "k_level_unlock", function () SetIcon("K Level Unlock") end)
-ScriptHost:AddWatchForCode("kLevelSettingWatch", "k_levels_setting", function () SetIcon("K Level Unlock") end)
+ScriptHost:AddWatchForCode("kLevelUnlockWatch", "setting_k_level_unlock", function () SetIcon("K Level Unlock") end)
+ScriptHost:AddWatchForCode("kLevelSettingWatch", "setting_k_levels", function () SetIcon("K Level Unlock") end)
 
 -- MARK: Letters
 function SetLetterStatus(settingCode, letterCode)
@@ -76,7 +76,7 @@ function SetPuzzleStatus()
     local bossReqCode
     local max = 0
     for world = 1, 8 do
-        bossReqCode = Tracker:FindObjectForCode("bossReq" .. world)
+        bossReqCode = Tracker:FindObjectForCode("setting_bossReq" .. world)
         if bossReqCode then
             if (bossReqCode.AcquiredCount > max) then
                 max = bossReqCode.AcquiredCount
@@ -121,7 +121,7 @@ end
 
 -- MARK: Squawks
 function SetSquawks()
-    local settingObj = Tracker:FindObjectForCode("fc_setting")
+    local settingObj = Tracker:FindObjectForCode("setting_fc")
     local squawksObj = Tracker:FindObjectForCode("squawks")
     if settingObj and squawksObj then
 
@@ -144,15 +144,15 @@ function SetItemStatus(itemType)
 
     local itemReq, itemAmount, mirrorEnabled
     if (itemType == "Button") then
-        itemReq = Tracker:FindObjectForCode("factory_button_setting")
+        itemReq = Tracker:FindObjectForCode("setting_factory_button")
         itemAmount = Tracker:FindObjectForCode("factory_button")
         mirrorEnabled = true
     elseif (itemType == "Shard") then
-        itemReq = Tracker:FindObjectForCode("mirror_shards_setting")
+        itemReq = Tracker:FindObjectForCode("setting_mirror_shards")
         itemAmount = Tracker:FindObjectForCode("mirror_shard")
-        mirrorEnabled = Tracker:FindObjectForCode("mirror_mode_setting")
+        mirrorEnabled = Tracker:FindObjectForCode("setting_mirror_mode")
     elseif (itemType == "Orb") then
-        itemReq = Tracker:FindObjectForCode("orbs_setting")
+        itemReq = Tracker:FindObjectForCode("setting_orb_amount")
         itemAmount = Tracker:FindObjectForCode("rare_orb")
         mirrorEnabled = true
     end

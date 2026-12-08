@@ -28,7 +28,7 @@ function WorldCheck(world, checkType)
         print(string.format("WorldCheck: Called with world = %s, checkType = %s", world, checkType))
     end
 
-    if (world == 9 and Tracker:FindObjectForCode("golden_temple_setting").CurrentStage == 0) then
+    if (world == 9 and Tracker:FindObjectForCode("setting_golden_temple").CurrentStage == 0) then
         if ENABLE_WORLDCHECK_LOG then
             print("WorldCheck: Ending early as the Golden Temple is not enabled.")
         end
@@ -45,7 +45,7 @@ function WorldCheck(world, checkType)
             if ENABLE_WORLDCHECK_LOG then print("WorldCheck: Ending early as the Golden Temple does not have KONG Letters.") end
             return false
         end
-        local kongSetting = Tracker:FindObjectForCode("kong_setting")
+        local kongSetting = Tracker:FindObjectForCode("setting_kong")
         if kongSetting then -- end early if kongs disabled or golden temple
             if kongSetting.CurrentStage == 0 then
                 if ENABLE_WORLDCHECK_LOG then print("WorldCheck: Ending early as KONG Letters are disabled.") end
@@ -99,7 +99,7 @@ function WorldCheck(world, checkType)
     end
 
     if (checkType == 2) then -- PUZZLE PIECES
-        local ppSetting = Tracker:FindObjectForCode("pp_setting")
+        local ppSetting = Tracker:FindObjectForCode("setting_pp")
         if ppSetting then
             if (ppSetting.CurrentStage == 0) then
                 if ENABLE_WORLDCHECK_LOG then print("WorldCheck: Ending early as Puzzle Pieces are disabled.") end
@@ -150,7 +150,7 @@ function WorldCheck(world, checkType)
     end
 
     if (checkType == 3 or checkType == 4) then -- LEVEL/MIRROR COMPLETIONS
-        if (checkType == 4 and Tracker:FindObjectForCode("mirror_mode_setting").CurrentStage == 0) then
+        if (checkType == 4 and Tracker:FindObjectForCode("setting_mirror_mode").CurrentStage == 0) then
             if ENABLE_WORLDCHECK_LOG then
                 print("WorldCheck: Ending early as Mirror Mode is not enabled.")
             end
@@ -239,19 +239,19 @@ function WorldCheck(world, checkType)
     if (checkType == 5) then -- TIME ATTACK MEDALS
         local randomizedMedals = 0
         local medalCodes = {}
-        if (Tracker:FindObjectForCode("ta_bronze_setting").CurrentStage == 1) then
+        if (Tracker:FindObjectForCode("setting_ta_bronze").CurrentStage == 1) then
             randomizedMedals = randomizedMedals + 1
             medalCodes[randomizedMedals] = "/Time Attack: Bronze"
         end
-        if (Tracker:FindObjectForCode("ta_silver_setting").CurrentStage == 1) then
+        if (Tracker:FindObjectForCode("setting_ta_silver").CurrentStage == 1) then
             randomizedMedals = randomizedMedals + 1
             medalCodes[randomizedMedals] = "/Time Attack: Silver"
         end
-        if (Tracker:FindObjectForCode("ta_gold_setting").CurrentStage == 1) then
+        if (Tracker:FindObjectForCode("setting_ta_gold").CurrentStage == 1) then
             randomizedMedals = randomizedMedals + 1
             medalCodes[randomizedMedals] = "/Time Attack: Gold"
         end
-        if (Tracker:FindObjectForCode("ta_shiny_gold_setting").CurrentStage == 1) then
+        if (Tracker:FindObjectForCode("setting_ta_shiny_gold").CurrentStage == 1) then
             randomizedMedals = randomizedMedals + 1
             medalCodes[randomizedMedals] = "/Time Attack: Shiny Gold"
         end
@@ -316,7 +316,7 @@ function BossCheck(world)
         print(string.format("BossCheck: Called with world = %s", world))
     end
     
-    local ppSetting = Tracker:FindObjectForCode("pp_setting")
+    local ppSetting = Tracker:FindObjectForCode("setting_pp")
     if ppSetting then
 
         if ppSetting.CurrentStage == 0 then -- Progressive Boss Level Unlocks
@@ -338,14 +338,14 @@ function BossCheck(world)
         else -- Puzzle Pieces
             local pp = Tracker:FindObjectForCode("puzzle_piece").AcquiredCount
             local bossReqs = {
-                Tracker:FindObjectForCode("bossreq1").AcquiredCount,
-                Tracker:FindObjectForCode("bossreq2").AcquiredCount,
-                Tracker:FindObjectForCode("bossreq3").AcquiredCount,
-                Tracker:FindObjectForCode("bossreq4").AcquiredCount,
-                Tracker:FindObjectForCode("bossreq5").AcquiredCount,
-                Tracker:FindObjectForCode("bossreq6").AcquiredCount,
-                Tracker:FindObjectForCode("bossreq7").AcquiredCount,
-                Tracker:FindObjectForCode("bossreq8").AcquiredCount
+                Tracker:FindObjectForCode("setting_bossreq1").AcquiredCount,
+                Tracker:FindObjectForCode("setting_bossreq2").AcquiredCount,
+                Tracker:FindObjectForCode("setting_bossreq3").AcquiredCount,
+                Tracker:FindObjectForCode("setting_bossreq4").AcquiredCount,
+                Tracker:FindObjectForCode("setting_bossreq5").AcquiredCount,
+                Tracker:FindObjectForCode("setting_bossreq6").AcquiredCount,
+                Tracker:FindObjectForCode("setting_bossreq7").AcquiredCount,
+                Tracker:FindObjectForCode("setting_bossreq8").AcquiredCount
             }
             for i = 1, (world + 1) do
                 if (pp < bossReqs[i]) then
@@ -387,14 +387,14 @@ function LetterCheck(world)
     
     world = tonumber(world)
     local kReqs = {
-        Tracker:FindObjectForCode("kReq1").AcquiredCount,
-        Tracker:FindObjectForCode("kReq2").AcquiredCount,
-        Tracker:FindObjectForCode("kReq3").AcquiredCount,
-        Tracker:FindObjectForCode("kReq4").AcquiredCount,
-        Tracker:FindObjectForCode("kReq5").AcquiredCount,
-        Tracker:FindObjectForCode("kReq6").AcquiredCount,
-        Tracker:FindObjectForCode("kReq7").AcquiredCount,
-        Tracker:FindObjectForCode("kReq8").AcquiredCount
+        Tracker:FindObjectForCode("setting_kReq1").AcquiredCount,
+        Tracker:FindObjectForCode("setting_kReq2").AcquiredCount,
+        Tracker:FindObjectForCode("setting_kReq3").AcquiredCount,
+        Tracker:FindObjectForCode("setting_kReq4").AcquiredCount,
+        Tracker:FindObjectForCode("setting_kReq5").AcquiredCount,
+        Tracker:FindObjectForCode("setting_kReq6").AcquiredCount,
+        Tracker:FindObjectForCode("setting_kReq7").AcquiredCount,
+        Tracker:FindObjectForCode("setting_kReq8").AcquiredCount
     }
     local letters = Tracker:FindObjectForCode("letters_" .. world).AcquiredCount
     if (letters < kReqs[world]) then
@@ -423,7 +423,7 @@ function ShardCheck()
         print("ShardCheck: Called.")
     end
 
-    if ((Tracker:FindObjectForCode("mirror_mode_setting")).CurrentStage == 0) then
+    if ((Tracker:FindObjectForCode("setting_mirror_mode")).CurrentStage == 0) then
         if ENABLE_SHARDCHECK_LOG then
             print("ShardCheck: Ending early as Mirror Mode is not enabled.")
         end
@@ -431,7 +431,7 @@ function ShardCheck()
     end
 
     local shardCount = Tracker:FindObjectForCode("mirror_shard").AcquiredCount
-    local shardReq = Tracker:FindObjectForCode("mirror_shards_setting").AcquiredCount
+    local shardReq = Tracker:FindObjectForCode("setting_mirror_shards").AcquiredCount
 
     if (shardCount < shardReq) then
         if ENABLE_SHARDCHECK_LOG then
@@ -461,7 +461,7 @@ function OrbCheck()
         print("OrbCheck: Called.")
     end
 
-    if ((Tracker:FindObjectForCode("golden_temple_setting")).CurrentStage == 0) then
+    if ((Tracker:FindObjectForCode("setting_golden_temple")).CurrentStage == 0) then
         if ENABLE_ORBCHECK_LOG then
             print("OrbCheck: Ending early as the Golden Temple is not enabled.")
         end
@@ -469,7 +469,7 @@ function OrbCheck()
     end
 
     local orbs = Tracker:FindObjectForCode("rare_orb")
-    local orbReq = Tracker:FindObjectForCode("orbs_setting")
+    local orbReq = Tracker:FindObjectForCode("setting_orb_amount")
     if orbs and orbReq then
 
         print(string.format("OrbCheck: Found %s collected Orbs. Found %s required orbs.", orbs.AcquiredCount, orbReq.CurrentStage))
@@ -494,7 +494,7 @@ function SmogCheck(smogLog)
         print(string.format("SmogCheck: Called for %s.", smogLog))
     end
 
-    if ((Tracker:FindObjectForCode("smog_clear_setting")).CurrentStage == 0) then
+    if ((Tracker:FindObjectForCode("setting_smog_clear")).CurrentStage == 0) then
         if ENABLE_SMOGCHECK_LOG then
             print("SmogCheck: Ending early as the Smog Clear option is not enabled.")
         end
@@ -537,7 +537,7 @@ function ButtonCheck(buttonLog)
         print(string.format("ButtonCheck: Called for %s.", buttonLog))
     end
 
-    local buttonReq = Tracker:FindObjectForCode("factory_button_setting")
+    local buttonReq = Tracker:FindObjectForCode("setting_factory_button")
     local buttonAmount = Tracker:FindObjectForCode("factory_button")
     if (buttonReq and buttonAmount) then
         if (buttonReq.AcquiredCount == 0) then
@@ -579,7 +579,7 @@ function LolCheck(lolLog)
         print(string.format("LoLCheck: Called for %s.", lolLog))
     end
 
-    if ((Tracker:FindObjectForCode("lolReq_setting")).CurrentStage == 0) then
+    if ((Tracker:FindObjectForCode("setting_lolReq")).CurrentStage == 0) then
         if ENABLE_LOLCHECK_LOG then
             print("LolCheck: Ending early as the 7-R Required option is not enabled.")
         end

@@ -23,8 +23,8 @@
                                 "item_size": "192,192",
                                 "rows": [
                                     [
-                                        "golden_temple_setting",
-                                        "orbs_setting"
+                                        "setting_golden_temple",
+                                        "setting_orb_amount"
                                     ]
                                 ]
                             }
@@ -41,19 +41,19 @@
                                 "item_size": "96,96",
                                 "rows": [
                                     [
-                                        "pp_setting"
+                                        "setting_pp"
                                     ],
                                     [
-                                        "bossReq1",
-                                        "bossReq2",
-                                        "bossReq3",
-                                        "bossReq4"
+                                        "setting_bossReq1",
+                                        "setting_bossReq2",
+                                        "setting_bossReq3",
+                                        "setting_bossReq4"
                                     ],
                                     [
-                                        "bossReq5",
-                                        "bossReq6",
-                                        "bossReq7",
-                                        "bossReq8"
+                                        "setting_bossReq5",
+                                        "setting_bossReq6",
+                                        "setting_bossReq7",
+                                        "setting_bossReq8"
                                     ]
                                 ]
                             }
@@ -70,20 +70,20 @@
                                 "item_size": "96,96",
                                 "rows": [
                                     [
-                                        "kong_setting",
-                                        "k_levels_setting"
+                                        "setting_kong",
+                                        "setting_k_levels"
                                     ],
                                     [
-                                        "kReq1",
-                                        "kReq2",
-                                        "kReq3",
-                                        "kReq4"
+                                        "setting_kReq1",
+                                        "setting_kReq2",
+                                        "setting_kReq3",
+                                        "setting_kReq4"
                                     ],
                                     [
-                                        "kReq5",
-                                        "kReq6",
-                                        "kReq7",
-                                        "kReq8"
+                                        "setting_kReq5",
+                                        "setting_kReq6",
+                                        "setting_kReq7",
+                                        "setting_kReq8"
                                     ]
                                 ]
                             }
@@ -100,17 +100,40 @@
                                 "item_size": "96,96",
                                 "rows": [
                                     [
-                                        "normal_clears_setting"
+                                        "setting_normal_clears"
                                     ],
                                     [
-                                        "mirror_mode_setting",
-                                        "mirror_shards_setting"
+                                        "setting_mirror_mode",
+                                        "setting_mirror_shards"
                                     ],
                                     [
-                                        "ta_bronze_setting",
-                                        "ta_silver_setting",
-                                        "ta_gold_setting",
-                                        "ta_shiny_gold_setting"
+                                        "setting_ta_bronze",
+                                        "setting_ta_silver",
+                                        "setting_ta_gold",
+                                        "setting_ta_shiny_gold"
+                                    ]
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "title": "BUNDLES",
+                        "icon": "images/settings/tabicons/tabicon_bundles.png",
+                        "content": [
+                            {
+                                "type": "itemgrid",
+                                "item_margin": "8,8",
+                                "h_alignment": "center",
+                                "item_size": "120,120",
+                                "rows": [
+                                    [
+                                        "setting_bundle_pp",
+                                        "setting_bundle_kong"
+                                    ],
+                                    [
+                                        "setting_bundle_clear",
+                                        "setting_bundle_mirror",
+                                        "setting_bundle_ta"
                                     ]
                                 ]
                             }
@@ -127,22 +150,22 @@
                                 "item_size": "96,96",
                                 "rows": [
                                     [
-                                        "key1_setting",
-                                        "key2_setting",
-                                        "key3_setting",
-                                        "key4_setting"
+                                        "setting_key1",
+                                        "setting_key2",
+                                        "setting_key3",
+                                        "setting_key4"
                                     ],
                                     [
-                                        "key5_setting",
-                                        "key6_setting",
-                                        "key7_setting",
-                                        "key8_setting"
+                                        "setting_key5",
+                                        "setting_key6",
+                                        "setting_key7",
+                                        "setting_key8"
                                     ],
                                     [
-                                        "smog_clear_setting",
-                                        "lolReq_setting",
-                                        "factory_button_setting",
-                                        "fc_setting"
+                                        "setting_smog_clear",
+                                        "setting_lolReq",
+                                        "setting_factory_button",
+                                        "setting_fc"
                                     ]
                                 ]
                             }

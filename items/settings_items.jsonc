@@ -17,13 +17,13 @@
             {
                 "name": "Normal Clears Disabled",
                 "img": "images/settings/level_clears/setting_normal_clears_disabled.png",
-                "codes": "normal_clears_setting, normal_clears_disabled",
+                "codes": "setting_normal_clears, normal_clears_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Normal Clears Enabled",
                 "img": "images/settings/level_clears/setting_normal_clears_enabled.png",
-                "codes": "normal_clears_setting, normal_clears_enabled",
+                "codes": "setting_normal_clears, normal_clears_enabled",
                 "inherit_codes": false
             }
         ]
@@ -38,13 +38,13 @@
             {
                 "name": "Mirror Mode Disabled",
                 "img": "images/settings/level_clears/setting_mirror_mode_disabled.png",
-                "codes": "mirror_mode_setting, mirror_mode_disabled",
+                "codes": "setting_mirror_mode, mirror_mode_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Mirror Mode Enabled",
                 "img": "images/settings/level_clears/setting_mirror_mode_enabled.png",
-                "codes": "mirror_mode_setting, mirror_mode_enabled",
+                "codes": "setting_mirror_mode, mirror_mode_enabled",
                 "inherit_codes": false
             }
         ]
@@ -53,7 +53,7 @@
         "name": "Mirror Shard Amount",
         "type": "consumable",
         "img": "images/settings/level_clears/setting_mirror_shards.png",
-        "codes": "mirror_shards_setting",
+        "codes": "setting_mirror_shards",
         "max_quantity": 25,
         "initial_quantity": 1
     },
@@ -67,13 +67,13 @@
             {
                 "name": "Time Attack: Bronze Medals Disabled",
                 "img": "images/settings/level_clears/setting_ta_bronze_disabled.png",
-                "codes": "ta_bronze_setting, ta_bronze_disabled",
+                "codes": "setting_ta_bronze, ta_bronze_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Time Attack: Bronze Medals Enabled",
                 "img": "images/settings/level_clears/setting_ta_bronze_enabled.png",
-                "codes": "ta_bronze_setting, ta_bronze_enabled",
+                "codes": "setting_ta_bronze, ta_bronze_enabled",
                 "inherit_codes": false
             }
         ]
@@ -88,13 +88,13 @@
             {
                 "name": "Time Attack: Silver Medals Disabled",
                 "img": "images/settings/level_clears/setting_ta_silver_disabled.png",
-                "codes": "ta_silver_setting, ta_silver_disabled",
+                "codes": "setting_ta_silver, ta_silver_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Time Attack: Silver Medals Enabled",
                 "img": "images/settings/level_clears/setting_ta_silver_enabled.png",
-                "codes": "ta_silver_setting, ta_silver_enabled",
+                "codes": "setting_ta_silver, ta_silver_enabled",
                 "inherit_codes": false
             }
         ]
@@ -109,13 +109,13 @@
             {
                 "name": "Time Attack: Gold Medals Disabled",
                 "img": "images/settings/level_clears/setting_ta_gold_disabled.png",
-                "codes": "ta_gold_setting, ta_gold_disabled",
+                "codes": "setting_ta_gold, ta_gold_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Time Attack: Gold Medals Enabled",
                 "img": "images/settings/level_clears/setting_ta_gold_enabled.png",
-                "codes": "ta_gold_setting, ta_gold_enabled",
+                "codes": "setting_ta_gold, ta_gold_enabled",
                 "inherit_codes": false
             }
         ]
@@ -130,13 +130,13 @@
             {
                 "name": "Time Attack: Shiny Gold Medals Disabled",
                 "img": "images/settings/level_clears/setting_ta_shiny_gold_disabled.png",
-                "codes": "ta_shiny_gold_setting, ta_shiny_gold_disabled",
+                "codes": "setting_ta_shiny_gold, ta_shiny_gold_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Time Attack: Shiny Gold Medals Enabled",
                 "img": "images/settings/level_clears/setting_ta_shiny_gold_enabled.png",
-                "codes": "ta_shiny_gold_setting, ta_shiny_gold_enabled",
+                "codes": "setting_ta_shiny_gold, ta_shiny_gold_enabled",
                 "inherit_codes": false
             }
         ]
@@ -152,13 +152,13 @@
             {
                 "name": "Golden Temple Not Included",
                 "img": "images/settings/goals/setting_golden_temple_disabled.png",
-                "codes": "golden_temple_setting, golden_temple_disabled",
+                "codes": "setting_golden_temple, golden_temple_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Golden Temple Included",
                 "img": "images/settings/goals/setting_golden_temple_enabled.png",
-                "codes": "golden_temple_setting, golden_temple_enabled",
+                "codes": "setting_golden_temple, golden_temple_enabled",
                 "inherit_codes": false
             }
         ]
@@ -173,55 +173,55 @@
             {
                 "name": "0 Rare Orbs Required",
                 "img": "images/settings/goals/setting_orbs0.png",
-                "codes": "orbs_setting, orbs0",
+                "codes": "setting_orb_amount, orbs0",
                 "inherit_codes": false
             },
             {
                 "name": "1 Rare Orb Required",
                 "img": "images/settings/goals/setting_orbs1.png",
-                "codes": "orbs_setting, orbs1",
+                "codes": "setting_orb_amount, orbs1",
                 "inherit_codes": false
             },
             {
                 "name": "2 Rare Orbs Required",
                 "img": "images/settings/goals/setting_orbs2.png",
-                "codes": "orbs_setting, orbs2",
+                "codes": "setting_orb_amount, orbs2",
                 "inherit_codes": false
             },
             {
                 "name": "3 Rare Orb Required",
                 "img": "images/settings/goals/setting_orbs3.png",
-                "codes": "orbs_setting, orbs3",
+                "codes": "setting_orb_amount, orbs3",
                 "inherit_codes": false
             },
             {
                 "name": "4 Rare Orbs Required",
                 "img": "images/settings/goals/setting_orbs4.png",
-                "codes": "orbs_setting, orbs4",
+                "codes": "setting_orb_amount, orbs4",
                 "inherit_codes": false
             },
             {
                 "name": "5 Rare Orbs Required",
                 "img": "images/settings/goals/setting_orbs5.png",
-                "codes": "orbs_setting, orbs5",
+                "codes": "setting_orb_amount, orbs5",
                 "inherit_codes": false
             },
             {
                 "name": "6 Rare Orbs Required",
                 "img": "images/settings/goals/setting_orbs6.png",
-                "codes": "orbs_setting, orbs6",
+                "codes": "setting_orb_amount, orbs6",
                 "inherit_codes": false
             },
             {
                 "name": "7 Rare Orbs Required",
                 "img": "images/settings/goals/setting_orbs7.png",
-                "codes": "orbs_setting, orbs7",
+                "codes": "setting_orb_amount, orbs7",
                 "inherit_codes": false
             },
             {
                 "name": "8 Rare Orbs Required",
                 "img": "images/settings/goals/setting_orbs8.png",
-                "codes": "orbs_setting, orbs8",
+                "codes": "setting_orb_amount, orbs8",
                 "inherit_codes": false
             }
         ]
@@ -237,13 +237,13 @@
             {
                 "name": "Puzzle Pieces Not Randomized",
                 "img": "images/settings/puzzle_pieces/setting_pp_disabled.png",
-                "codes": "pp_setting, pp_disabled",
+                "codes": "setting_pp, pp_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Puzzle Pieces Randomized",
                 "img": "images/settings/puzzle_pieces/setting_pp_enabled.png",
-                "codes": "pp_setting, pp_enabled",
+                "codes": "setting_pp, pp_enabled",
                 "inherit_codes": false
             }
         ]
@@ -252,7 +252,7 @@
         "name": "Boss Puzzle Piece Requirement (W1)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq1.png",
-        "codes": "bossReq1",
+        "codes": "setting_bossReq1",
         "max_quantity": 371,
         "initial_quantity": 20
     },
@@ -260,7 +260,7 @@
         "name": "Boss Puzzle Piece Requirement (W2)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq2.png",
-        "codes": "bossReq2",
+        "codes": "setting_bossReq2",
         "max_quantity": 371,
         "initial_quantity": 50
     },
@@ -268,7 +268,7 @@
         "name": "Boss Puzzle Piece Requirement (W3)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq3.png",
-        "codes": "bossReq3",
+        "codes": "setting_bossReq3",
         "max_quantity": 371,
         "initial_quantity": 80
     },
@@ -276,7 +276,7 @@
         "name": "Boss Puzzle Piece Requirement (W4)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq4.png",
-        "codes": "bossReq4",
+        "codes": "setting_bossReq4",
         "max_quantity": 371,
         "initial_quantity": 110
     },
@@ -284,7 +284,7 @@
         "name": "Boss Puzzle Piece Requirement (W5)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq5.png",
-        "codes": "bossReq5",
+        "codes": "setting_bossReq5",
         "max_quantity": 371,
         "initial_quantity": 150
     },
@@ -292,7 +292,7 @@
         "name": "Boss Puzzle Piece Requirement (W6)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq6.png",
-        "codes": "bossReq6",
+        "codes": "setting_bossReq6",
         "max_quantity": 371,
         "initial_quantity": 200
     },
@@ -300,7 +300,7 @@
         "name": "Boss Puzzle Piece Requirement (W7)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq7.png",
-        "codes": "bossReq7",
+        "codes": "setting_bossReq7",
         "max_quantity": 371,
         "initial_quantity": 260
     },
@@ -308,7 +308,7 @@
         "name": "Boss Puzzle Piece Requirement (W8)",
         "type": "consumable",
         "img": "images/settings/puzzle_pieces/setting_bossReq8.png",
-        "codes": "bossReq8",
+        "codes": "setting_bossReq8",
         "max_quantity": 371,
         "initial_quantity": 320
     },
@@ -323,13 +323,13 @@
             {
                 "name": "KONG Letters Not Randomized",
                 "img": "images/settings/kong_letters/setting_kong_disabled.png",
-                "codes": "kong_setting, kong_disabled",
+                "codes": "setting_kong, kong_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "KONG Letters Randomized",
                 "img": "images/settings/kong_letters/setting_kong_enabled.png",
-                "codes": "kong_setting, kong_enabled",
+                "codes": "setting_kong, kong_enabled",
                 "inherit_codes": false
             }
         ]
@@ -344,13 +344,13 @@
             {
                 "name": "K Levels Not Randomized",
                 "img": "images/settings/kong_letters/setting_k_levels_disabled.png",
-                "codes": "k_levels_setting, k_levels_disabled",
+                "codes": "setting_k_levels, k_levels_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "K Levels Randomized",
                 "img": "images/settings/kong_letters/setting_k_levels_enabled.png",
-                "codes": "k_levels_setting, k_levels_enabled",
+                "codes": "setting_k_levels, k_levels_enabled",
                 "inherit_codes": false
             }
         ]
@@ -359,7 +359,7 @@
         "name": "K-Level Letter Requirement (W1)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq1.png",
-        "codes": "kReq1",
+        "codes": "setting_kReq1",
         "max_quantity": 24,
         "initial_quantity": 24
     },
@@ -367,7 +367,7 @@
         "name": "K-Level Letter Requirement (W2)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq2.png",
-        "codes": "kReq2",
+        "codes": "setting_kReq2",
         "max_quantity": 28,
         "initial_quantity": 28
     },
@@ -375,7 +375,7 @@
         "name": "K-Level Letter Requirement (W3)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq3.png",
-        "codes": "kReq3",
+        "codes": "setting_kReq3",
         "max_quantity": 24,
         "initial_quantity": 24
     },
@@ -383,7 +383,7 @@
         "name": "K-Level Letter Requirement (W4)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq4.png",
-        "codes": "kReq4",
+        "codes": "setting_kReq4",
         "max_quantity": 20,
         "initial_quantity": 20
     },
@@ -391,7 +391,7 @@
         "name": "K-Level Letter Requirement (W5)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq5.png",
-        "codes": "kReq5",
+        "codes": "setting_kReq5",
         "max_quantity": 32,
         "initial_quantity": 32
     },
@@ -399,7 +399,7 @@
         "name": "K-Level Letter Requirement (W6)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq6.png",
-        "codes": "kReq6",
+        "codes": "setting_kReq6",
         "max_quantity": 32,
         "initial_quantity": 32
     },
@@ -407,7 +407,7 @@
         "name": "K-Level Letter Requirement (W7)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq7.png",
-        "codes": "kReq7",
+        "codes": "setting_kReq7",
         "max_quantity": 28,
         "initial_quantity": 28
     },
@@ -415,9 +415,115 @@
         "name": "K-Level Letter Requirement (W8)",
         "type": "consumable",
         "img": "images/settings/kong_letters/setting_kReq8.png",
-        "codes": "kReq8",
+        "codes": "setting_kReq8",
         "max_quantity": 28,
         "initial_quantity": 28
+    },
+    // MARK: Bundles
+    {
+        "name": "Puzzle Piece Bundle Setting",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+		"initial_stage_idx": 1, // True
+        "stages": [
+            {
+                "name": "Puzzle Pieces Bundles Disabled",
+                "img": "images/settings/bundles/setting_bundle_pp_disabled.png",
+                "codes": "setting_bundle_pp, setting_bundle_pp_disabled",
+                "inherit_codes": false
+            },
+            {
+                "name": "Puzzle Pieces Bundles Enabled",
+                "img": "images/settings/bundles/setting_bundle_pp_enabled.png",
+                "codes": "setting_bundle_pp, setting_bundle_pp_enabled",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "KONG Letter Bundle Setting",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+		"initial_stage_idx": 1, // True
+        "stages": [
+            {
+                "name": "KONG Letter Bundles Disabled",
+                "img": "images/settings/bundles/setting_bundle_kong_disabled.png",
+                "codes": "setting_bundle_kong, setting_bundle_kong_disabled",
+                "inherit_codes": false
+            },
+            {
+                "name": "KONG Letter Bundles Enabled",
+                "img": "images/settings/bundles/setting_bundle_kong_enabled.png",
+                "codes": "setting_bundle_kong, setting_bundle_kong_enabled",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Clear Bundle Setting",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+		"initial_stage_idx": 1, // True
+        "stages": [
+            {
+                "name": "Clear Bundles Disabled",
+                "img": "images/settings/bundles/setting_bundle_clear_disabled.png",
+                "codes": "setting_bundle_clear, setting_bundle_clear_disabled",
+                "inherit_codes": false
+            },
+            {
+                "name": "Clear Bundles Enabled",
+                "img": "images/settings/bundles/setting_bundle_clear_enabled.png",
+                "codes": "setting_bundle_clear, setting_bundle_clear_enabled",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Mirror Mode Bundle Setting",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+		"initial_stage_idx": 1, // True
+        "stages": [
+            {
+                "name": "Mirror Mode Bundles Disabled",
+                "img": "images/settings/bundles/setting_bundle_mirror_disabled.png",
+                "codes": "setting_bundle_mirror, setting_bundle_mirror_disabled",
+                "inherit_codes": false
+            },
+            {
+                "name": "Mirror Mode Bundles Enabled",
+                "img": "images/settings/bundles/setting_bundle_mirror_enabled.png",
+                "codes": "setting_bundle_mirror, setting_bundle_mirror_enabled",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Time Attack Bundle Setting",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+		"initial_stage_idx": 1, // True
+        "stages": [
+            {
+                "name": "Time Attack Bundles Disabled",
+                "img": "images/settings/bundles/setting_bundle_ta_disabled.png",
+                "codes": "setting_bundle_ta, setting_bundle_ta_disabled",
+                "inherit_codes": false
+            },
+            {
+                "name": "Time Attack Bundles Enabled",
+                "img": "images/settings/bundles/setting_bundle_ta_enabled.png",
+                "codes": "setting_bundle_ta, setting_bundle_ta_enabled",
+                "inherit_codes": false
+            }
+        ]
     },
     // MARK: Map Keys
     {
@@ -430,13 +536,13 @@
             {
                 "name": "Randomized Jungle Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key1_setting, key1_disabled",
+                "codes": "setting_key1, key1_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Jungle Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key1_setting, key1_enabled",
+                "codes": "setting_key1, key1_enabled",
                 "inherit_codes": false
             }
         ]
@@ -451,13 +557,13 @@
             {
                 "name": "Randomized Beach Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key2_setting, key2_disabled",
+                "codes": "setting_key2, key2_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Beach Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key2_setting, key2_enabled",
+                "codes": "setting_key2, key2_enabled",
                 "inherit_codes": false
             }
         ]
@@ -472,13 +578,13 @@
             {
                 "name": "Randomized Ruins Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key3_setting, key3_disabled",
+                "codes": "setting_key3, key3_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Ruins Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key3_setting, key3_enabled",
+                "codes": "setting_key3, key3_enabled",
                 "inherit_codes": false
             }
         ]
@@ -493,13 +599,13 @@
             {
                 "name": "Randomized Cave Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key4_setting, key4_disabled",
+                "codes": "setting_key4, key4_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Cave Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key4_setting, key4_enabled",
+                "codes": "setting_key4, key4_enabled",
                 "inherit_codes": false
             }
         ]
@@ -514,13 +620,13 @@
             {
                 "name": "Randomized Forest Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key5_setting, key5_disabled",
+                "codes": "setting_key5, key5_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Forest Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key5_setting, key5_enabled",
+                "codes": "setting_key5, key5_enabled",
                 "inherit_codes": false
             }
         ]
@@ -535,13 +641,13 @@
             {
                 "name": "Randomized Cliff Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key6_setting, key6_disabled",
+                "codes": "setting_key6, key6_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Cliff Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key6_setting, key6_enabled",
+                "codes": "setting_key6, key6_enabled",
                 "inherit_codes": false
             }
         ]
@@ -556,13 +662,13 @@
             {
                 "name": "Randomized Factory Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key7_setting, key7_disabled",
+                "codes": "setting_key7, key7_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Factory Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key7_setting, key7_enabled",
+                "codes": "key7, key7_enabled",
                 "inherit_codes": false
             }
         ]
@@ -577,13 +683,13 @@
             {
                 "name": "Randomized Volcano Key Disabled",
                 "img": "images/settings/misc/setting_key_disabled.png",
-                "codes": "key8_setting, key8_disabled",
+                "codes": "setting_key8, key8_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Randomized Volcano Key Enabled",
                 "img": "images/settings/misc/setting_key_enabled.png",
-                "codes": "key8_setting, key8_enabled",
+                "codes": "setting_key8, key8_enabled",
                 "inherit_codes": false
             }
         ]
@@ -599,13 +705,13 @@
             {
                 "name": "Smog Clear Disabled",
                 "img": "images/settings/misc/setting_smog_clear_disabled.png",
-                "codes": "smog_clear_setting, smog_clear_disabled",
+                "codes": "setting_smog_clear, smog_clear_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Smog Clear Enabled",
                 "img": "images/settings/misc/setting_smog_clear_enabled.png",
-                "codes": "smog_clear_setting, smog_clear_enabled",
+                "codes": "setting_smog_clear, smog_clear_enabled",
                 "inherit_codes": false
             }
         ]
@@ -620,13 +726,13 @@
             {
                 "name": "7-R Required Disabled",
                 "img": "images/settings/misc/setting_lolReq_disabled.png",
-                "codes": "lolReq_setting, lolReq_disabled",
+                "codes": "setting_lolReq, lolReq_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "7-R Required Enabled",
                 "img": "images/settings/misc/setting_lolReq_enabled.png",
-                "codes": "lolReq_setting, lolReq_enabled",
+                "codes": "setting_lolReq, lolReq_enabled",
                 "inherit_codes": false
             }
         ]
@@ -635,7 +741,7 @@
         "name": "Required Factory Buttons Setting",
         "type": "consumable",
         "img": "images/settings/misc/setting_factory_button.png",
-        "codes": "factory_button_setting",
+        "codes": "setting_factory_button",
         "max_quantity": 15,
         "initial_quantity": 3
     },
@@ -649,13 +755,13 @@
             {
                 "name": "Feathery Companion Enabled",
                 "img": "images/settings/misc/setting_fc_disabled.png",
-                "codes": "fc_setting, fc_disabled",
+                "codes": "setting_fc, fc_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Feathery Companion Disabled",
                 "img": "images/settings/misc/setting_fc_enabled.png",
-                "codes": "fc_setting, fc_enabled",
+                "codes": "setting_fc, fc_enabled",
                 "inherit_codes": false
             }
         ]
@@ -670,13 +776,13 @@
             {
                 "name": "Shopsanity Disabled",
                 "img": "images/settings/misc/setting_shopsanity_disabled.png",
-                "codes": "shopsanity_setting, shopsanity_disabled",
+                "codes": "setting_shopsanity, shopsanity_disabled",
                 "inherit_codes": false
             },
             {
                 "name": "Shopsanity Enabled",
                 "img": "images/settings/misc/setting_shopsanity_enabled.png",
-                "codes": "shopsanity_setting, shopsanity_enabled",
+                "codes": "setting_shopsanity, shopsanity_enabled",
                 "inherit_codes": false
             }
         ]
