@@ -19,9 +19,11 @@
                             {
                                 "type": "itemgrid",
                                 "item_margin": "4,4",
-                                "h_alignment": "left",
-                                "item_size": "192,192",
+                                "item_size": "144,144",
                                 "rows": [
+                                    [
+                                        "setting_goal"
+                                    ],
                                     [
                                         "setting_golden_temple",
                                         "setting_orb_amount"

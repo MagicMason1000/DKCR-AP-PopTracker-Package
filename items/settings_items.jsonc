@@ -143,7 +143,58 @@
     },
     // MARK: Goals
     {
-        "name": "Randomize Golden Temple",
+        "name": "Goal",
+        "type": "progressive",
+        "loop": true,
+        "allow_disabled": false,
+        "initial_stage_idx": 0, // False
+        "stages": [
+            {
+                "name": "Tiki Tong Terror",
+                "img": "images/settings/goals/setting_goal_triple-t.png",
+                "codes": "setting_goal, setting_goal_ttt",
+                "inherit_codes": false
+            },
+            {
+                "name": "Golden Temple",
+                "img": "images/settings/goals/setting_goal_gt.png",
+                "codes": "setting_goal, setting_goal_gt",
+                "inherit_codes": false
+            },
+            {
+                "name": "All K Levels",
+                "img": "images/settings/goals/setting_goal_all-ks.png",
+                "codes": "setting_goal, setting_goal_all-ks",
+                "inherit_codes": false
+            }/*,
+            {
+                "name": "All Bosses",
+                "img": "images/settings/goals/setting_goal_all-bosses.png",
+                "codes": "setting_goal, setting_goal_all-bosses",
+                "inherit_codes": false
+            },
+            {
+                "name": "All Levels",
+                "img": "images/settings/goals/setting_goal_all-lvls.png",
+                "codes": "setting_goal, setting_goal_all-lvls",
+                "inherit_codes": false
+            },
+            {
+                "name": "All KONG Letters",
+                "img": "images/settings/goals/setting_goal_all-kongs.png",
+                "codes": "setting_goal, setting_goal_all-kongs",
+                "inherit_codes": false
+            },
+            {
+                "name": "All Puzzle Pieces",
+                "img": "images/settings/goals/setting_goal_all-pps.png",
+                "codes": "setting_goal, setting_goal_all-pps",
+                "inherit_codes": false
+            }*/
+        ]
+    },
+    {
+        "name": "Include Golden Temple",
         "type": "progressive",
         "loop": true,
         "allow_disabled": false,

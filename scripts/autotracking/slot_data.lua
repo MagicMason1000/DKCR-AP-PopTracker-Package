@@ -3,6 +3,10 @@
 function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the AP World and uses it to automatically adjust randomizer settings in the pack.
 	local abled = {"Disabled", "Enabled"} -- used only for debug logging
     local setting = { -- Easy list of item codes for the various settings.
+		GoalOption = Tracker:FindObjectForCode("setting_goal"),
+		GoldenTemple = Tracker:FindObjectForCode("setting_golden_temple"),
+        RareOrbAmount = Tracker:FindObjectForCode("setting_orb_amount"),
+
         NormalClears = Tracker:FindObjectForCode("setting_normal_clears"),
 		MMEnabled = Tracker:FindObjectForCode("setting_mirror_mode"),
 		MMShards = Tracker:FindObjectForCode("setting_mirror_shards"),
@@ -18,6 +22,24 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
         BossReq7 = Tracker:FindObjectForCode("setting_bossReq7"),
         BossReq8 = Tracker:FindObjectForCode("setting_bossReq8"),
 
+        LetterReq1 = Tracker:FindObjectForCode("setting_kReq1"),
+        LetterReq2 = Tracker:FindObjectForCode("setting_kReq2"),
+        LetterReq3 = Tracker:FindObjectForCode("setting_kReq3"),
+        LetterReq4 = Tracker:FindObjectForCode("setting_kReq4"),
+        LetterReq5 = Tracker:FindObjectForCode("setting_kReq5"),
+        LetterReq6 = Tracker:FindObjectForCode("setting_kReq6"),
+        LetterReq7 = Tracker:FindObjectForCode("setting_kReq7"),
+        LetterReq8 = Tracker:FindObjectForCode("setting_kReq8"),
+
+        Key1 = Tracker:FindObjectForCode("setting_key1"),
+        Key2 = Tracker:FindObjectForCode("setting_key2"),
+        Key3 = Tracker:FindObjectForCode("setting_key3"),
+        Key4 = Tracker:FindObjectForCode("setting_key4"),
+        Key5 = Tracker:FindObjectForCode("setting_key5"),
+        Key6 = Tracker:FindObjectForCode("setting_key6"),
+        Key7 = Tracker:FindObjectForCode("setting_key7"),
+        Key8 = Tracker:FindObjectForCode("setting_key8"),
+
         KLevels = Tracker:FindObjectForCode("setting_k_levels"),
 
         TABronze = Tracker:FindObjectForCode("setting_ta_bronze"),
@@ -31,12 +53,9 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
         BundleMirror = Tracker:FindObjectForCode("setting_bundle_mirror"),
         BundleTA = Tracker:FindObjectForCode("setting_bundle_ta"),
 
-		GoldenTemple = Tracker:FindObjectForCode("setting_golden_temple"),
-        RareOrbAmount = Tracker:FindObjectForCode("setting_orb_amount"),
-
         SmogClear = Tracker:FindObjectForCode("setting_smog_clear"),
         LOL = Tracker:FindObjectForCode("setting_lolReq"),
-        Button = Tracker:FindObjectForCode("setting_factory_button"),
+        FactoryButton = Tracker:FindObjectForCode("setting_factory_button"),
         FeatheryCompanion = Tracker:FindObjectForCode("setting_fc")
     }
 	local item = {
@@ -113,7 +132,20 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 		Squawks = APWorldData["squawks"]
 	}
 
-	-- MARK: Apply
+	-- MARK: Goals
+	-- Goal
+	-- 0 = Triple T
+	-- 1 = Golden Temple
+	-- 2 = All K Levels
+	if (setting.GoalOption and slotData.GoalOption) then
+		setting.GoalOption.CurrentStage = slotData.GoalOption
+		if ENABLE_DEBUG_LOG then
+			print(string.format("ApplySlotData: set Goal setting to %s", slotData.GoalOption))
+		end
+	elseif ENABLE_DEBUG_LOG then
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Goal setting.\n\tsetting.GoalOption = %s\n\tslotData.GoalOption = %s", setting.GoalOption, slotData.GoalOption))
+	end
+
 	-- Level Clear type settings
 	if (setting.NormalClears and slotData.NormalClears) then
 		setting.NormalClears.CurrentStage = slotData.NormalClears
@@ -187,7 +219,7 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 		slotData.LetterReq7,
 		slotData.LetterReq8
 	}
-	local kReqSetting = {
+	local kReqSettings = {
 		setting.LetterReq1,
 		setting.LetterReq2,
 		setting.LetterReq3,
@@ -198,13 +230,13 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 		setting.LetterReq8
 	}
 	for world = 1, 8 do
-		if kReqSetting[world] and kReqsData[world] then
-			kReqSetting[world].AcquiredCount = kReqsData[world]
+		if (kReqSettings[world] and kReqsData[world]) then
+			kReqSettings[world].AcquiredCount = kReqsData[world]
 			if ENABLE_DEBUG_LOG then
 				print(string.format("ApplySlotData: set K Level requirement for World %s to %s KONG Letters", world, kReqsData[world]))
 			end
 		elseif ENABLE_DEBUG_LOG then
-			print(string.format(ERROR .. "ApplySlotData failed check nil for K Level reqs.\n\tkReqSetting[world] = %s\n\tworld = %s\n\tkReqsData[world] = %s", kReqSetting[world], world, kReqsData[world]))
+			print(string.format(ERROR .. "ApplySlotData failed check nil for K Level reqs.\n\tkReqSettings[%s] = %s\n\tkReqsData[%s] = %s", world, kReqSettings[world], world, kReqsData[world]))
 		end
 	end
 
@@ -230,13 +262,13 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 		setting.Key8
 	}
 	for world = 1, 8 do
-		if keySettings[world] and keyData[world] then
+		if (keySettings[world] and keyData[world]) then
 			keySettings[world].CurrentStage = keyData[world]
 			if ENABLE_DEBUG_LOG then
 				print(string.format("ApplySlotData: set Randomized Map Key option for World %s to %s (%s)", world, keyData[world], abled[1 + keyData[world]]))
 			end
 		elseif ENABLE_DEBUG_LOG then
-			print(string.format(ERROR .. "ApplySlotData failed check nil for Map Key settings.\n\tworld = %s\n\tkeySettings[world] = %s\n\tkeyData[world] = %s", world, keySettings[world], keyData[world]))
+			print(string.format(ERROR .. "ApplySlotData failed check nil for Map Key settings.\n\tkeySettings[%s] = %s\n\tkeyData[%s] = %s", world, keySettings[world], world, keyData[world]))
 		end
 	end
 
@@ -351,15 +383,15 @@ function ApplySlotData(APWorldData) -- Takes APWorldData table provided by the A
 	end
 	
 	-- Factory Button Amount setting
-	if setting.ButtonReq and item.FactoryButton and slotData.FactoryButtons then
-		setting.ButtonReq.AcquiredCount = slotData.FactoryButtons
+	if setting.FactoryButton and item.FactoryButton and slotData.FactoryButtons then
+		setting.FactoryButton.AcquiredCount = slotData.FactoryButtons
 		item.FactoryButton.MaxCount = slotData.FactoryButtons
 		if ENABLE_DEBUG_LOG then
 			print(string.format("ApplySlotData: 7-R Unlock amount setting set to %s Factory Buttons", slotData.FactoryButtons))
 			print(string.format("ApplySlotData: Factory Button max item amount set to %s", slotData.FactoryButtons))
 		end
 	elseif ENABLE_DEBUG_LOG then
-		print(string.format(ERROR .. "ApplySlotData failed check nil for Factory Button setting.\n\tbuttonSetObj = %s\n\tsetting.FactoryButton = %s\n\tslotData.FactoryButtons = %s", setting.ButtonReq, item.FactoryButton, slotData.FactoryButtons))
+		print(string.format(ERROR .. "ApplySlotData failed check nil for Factory Button setting.\n\tsetting.FactoryButton = %s\n\tsetting.FactoryButton = %s\n\tslotData.FactoryButtons = %s", setting.FactoryButton, item.FactoryButton, slotData.FactoryButtons))
 	end
 	
 	-- Feathery Companion setting
